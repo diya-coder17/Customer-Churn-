@@ -1,53 +1,64 @@
-# 📞 Telecom Customer Churn Prediction
+# Telecom Churn Prediction
 
-This repository contains an end-to-end implementation of a **Customer Churn Prediction Model** using **Logistic Regression** on a telecom dataset.  
-
-The goal is to classify whether a customer is likely to churn (`1`) or stay (`0`).
-
----
-
-## 🔑 Key Features
-- Data preprocessing: handling categorical/numerical features, scaling, and encoding
-- Feature selection and removal of correlated variables
-- Logistic Regression baseline model
-- Model evaluation using:
-  - Classification report
-  - Confusion matrix
-  - ROC Curve & AUC Score
-- Visualization of model performance
+## 📌 Project Overview
+This project analyzes a telecom dataset to predict customer churn using machine learning models.  
+The workflow includes **data preprocessing, feature engineering, visualization, and advanced classification models**.  
 
 ---
 
-## 📊 Model Performance
+## ✅ Completed Tasks
 
-**Algorithm:** Logistic Regression  
+- **Task 1:** Logistic Regression
+  - Preprocessing: Label Encoding, One-Hot Encoding, Standard Scaling
+  - Evaluation: Accuracy, Precision, Recall, F1-score, ROC-AUC
+  - Visualizations: Confusion Matrix, ROC Curve, Feature Importance (coefficients)
 
-| Metric        | Value  |
-|---------------|--------|
-| Accuracy      | 82.16% |
-| ROC AUC Score | 0.5530 |
-
-**Classification Report:**
-
-| Class | Precision | Recall | F1-score | Support |
-|-------|-----------|--------|----------|---------|
-| 0 (Not Churn) | 0.84 | 0.97 | 0.90 | 547 |
-| 1 (Churn)     | 0.52 | 0.13 | 0.21 | 120 |
-
-⚡ **Insight:**  
-The model performs well on predicting **non-churn customers** but struggles with **churn prediction**, mainly due to class imbalance. Future work will focus on **balancing techniques** and **advanced models** (Random Forest, XGBoost, Neural Networks).
+- **Task 2:** Random Forest Classifier (Advanced)
+  - Implemented Random Forest model with 100 trees and tuned hyperparameters
+  - **Cross-validation (5-fold)** for stable F1 score evaluation
+  - **GridSearchCV** for optimal hyperparameter selection
+  - **Feature Importance Analysis** using tree-based feature importances
+  - Visualizations: Confusion Matrix, ROC Curve, Feature Importance Bar Plot
+  - Achieved improved recall on churners compared to Logistic Regression
 
 ---
 
-## 🛠️ Tech Stack
-- Python 3.x
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib, Seaborn, Plotly
+## 📊 Tools & Libraries
+- **Python**
+- pandas, numpy, matplotlib, seaborn, plotly
+- scikit-learn
+- yellowbrick (for discrimination threshold visualization)
 
 ---
 
-✨ Author
+## 🚀 How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/diya-coder17/Customer-Churn-.git
+````
 
-👩‍💻 Diya Agarwal
+2. Install dependencies:
 
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Open Jupyter Notebook and run step by step:
+
+   ```bash
+   jupyter notebook
+   ```
+
+---
+
+## 📌 Results & Insights
+
+* Logistic Regression provided baseline performance.
+* Random Forest (with hyperparameter tuning) improved classification, especially recall for churn customers.
+* Feature importance revealed top churn drivers (e.g., customer service calls, international plan, day/eve minutes).
+
+---
+
+## 👩‍💻 Author
+
+**Diya Agarwal**
+Data Science & AI Undergraduate | IIT Guwahati
